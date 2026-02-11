@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita — Importance & Wisdom</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main navigation">
+            <a href="#home" class="logo">Bhagavad Gita</a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section section-hero">
+            <div class="hero-content">
+                <h1 class="hero-title">The Song of God</h1>
+                <p class="hero-subtitle">Timeless wisdom from the dialogue between Arjuna and Lord Krishna</p>
+            </div>
+            <div class="hero-image-wrap">
+                <img 
+                    src="assets/bhagavad-gita-hero.png" 
+                    alt="Lord Krishna and Prince Arjuna in the chariot on the battlefield of Kurukshetra — Bhagavad Gita" 
+                    class="hero-image"
+                    width="1200"
+                    height="800"
+                    fetchpriority="high"
+                >
+            </div>
+            <div class="intro-block">
+                <p class="intro-text">
+                    The Bhagavad Gita, often referred to as the "Song of God," is a 700-verse Hindu scripture embedded within the epic Mahabharata. It takes the form of a profound dialogue between the warrior prince Arjuna and Lord Krishna, who serves as his charioteer.
+                </p>
+                <p class="intro-text">
+                    Facing a moral crisis on the battlefield of Kurukshetra, Arjuna is paralyzed by the prospect of fighting his own kin. Krishna's counsel transcends the immediate conflict, offering timeless wisdom on Dharma (duty), Yoga, and the nature of the soul. It remains a cornerstone of Indian philosophy, guiding individuals toward self-realization and selfless action.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section section-about">
+            <div class="container">
+                <h2 class="section-title">Why the Gita Matters</h2>
+                <p class="about-lead">
+                    The Bhagavad Gita is far more than an ancient religious text; it is a practical manual for navigating the complexities of human existence. Its relevance persists because it addresses the universal struggle of the human mind caught between desire, duty, and doubt.
+                </p>
+                <div class="about-cards">
+                    <article class="about-card">
+                        <h3 class="about-card-title">a. Mastery Over the Mind and Emotions</h3>
+                        <p>
+                            The Gita provides a psychological framework for maintaining inner peace. Krishna describes the mind as a "restless friend or a turbulent enemy." By practicing Equanimity (Samatvam), individuals learn to remain steady through life's inevitable fluctuations—success and failure, joy and sorrow. It teaches us that while we cannot control external events, we can master our internal response to them.
+                        </p>
+                    </article>
+                    <article class="about-card">
+                        <h3 class="about-card-title">b. The Philosophy of Selfless Action</h3>
+                        <p>
+                            Perhaps its most famous contribution is <em>Karma Yoga</em>: the path of selfless action. The Gita famously advises:
+                        </p>
+                        <blockquote class="gita-quote">
+                            "You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions."
+                        </blockquote>
+                        <p>
+                            In a modern world driven by results and "hustle culture," this teaching is an antidote to anxiety. By focusing on the process rather than the outcome, we reduce stress and perform our work with greater excellence and integrity.
+                        </p>
+                    </article>
+                    <article class="about-card">
+                        <h3 class="about-card-title">c. Understanding Dharma (Duty)</h3>
+                        <p>
+                            The Gita emphasizes finding and following one's <em>Svadharma</em> (personal duty). It suggests that it is better to do one's own duty imperfectly than to master the duty of another. This encourages individuals to live authentically according to their own nature and talents, fostering a sense of purpose and social harmony.
+                        </p>
+                    </article>
+                    <article class="about-card">
+                        <h3 class="about-card-title">d. Resilience in Times of Crisis</h3>
+                        <p>
+                            Arjuna's "mid-life crisis" on the battlefield mirrors our own moments of paralysis when facing tough decisions. The Gita provides the moral courage to stand up for what is right, even when it is difficult. It reminds us of the eternal nature of the soul, helping us transcend the fear of change and loss.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-contact">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <p class="contact-intro">Have a question or reflection about the Bhagavad Gita? Send a message.</p>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name">
+                        <span class="form-error" id="name-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email">
+                        <span class="form-error" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="query">Query</label>
+                        <textarea id="query" name="query" rows="5" required placeholder="Your question or message..."></textarea>
+                        <span class="form-error" id="query-error" role="alert"></span>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Send Message</button>
+                </form>
+                <p class="form-success" id="form-success" hidden>Thank you. Your message has been sent.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-text">Bhagavad Gita — A guide to self-realization and selfless action.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
